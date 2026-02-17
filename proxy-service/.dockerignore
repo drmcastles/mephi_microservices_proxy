@@ -1,0 +1,9 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!src/
+!pom.xml
+!Dockerfile
+!.dockerignore
+.git/
+*.md
+*.log
